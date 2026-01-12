@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Values</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 36px;
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        main {
+            padding: 20px;
+            background-color: white;
+            text-align: center;
+        }
+
+        img {
+            max-width: 300px;
+            display: block;
+            margin: 20px auto;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background-color: #1a252f;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>My Personal Values</h1>
+    </header>
+
+    <main>
+
+        <!-- PAGE 1 -->
+        <div id="page1">
+            <img src="values_image.jpg" alt="Personal values image">
+
+            <h2>Empathy</h2>
+            <p>1. I value the ability to be able to understand what people are going through no matter the circumstances.</p>
+            <p>2. I have personally been through and seen many things, which makes it easy to sympathize with others.</p>
+            <p>3. This is important to me because I don't want anyone that I care about to ever go through something alone.</p>
+            <p>4. If you are there for people through their highs and lows, they are likely to recognize that and do the same for you.</p>
+
+            <h2>Success</h2>
+            <p>1. I value the ability to succeed in anything I put my mind to in life.</p>
+            <p>2. With social media, it is so easily accessible to see others succeeding in all facets of life, I want the same for myself.</p>
+            <p>3. This is important for me because I want to be in a position to provide for the people I love.</p>
+            <p>4. Succeeding to me doesn't mean making millions of dollars, it means working hard in something I am passionate about enough to see positive results.</p>
+
+            <h2>Adaptability</h2>
+            <p>1. I value the ability to adapt in any situation to improve said situation in any way I see fit.</p>
+            <p>2. Life is everchanging, and seeing these changes without the ability to recognize and improve from them seems unwise.</p>
+            <p>3. This is important to me because I never want to be in a position that I am not comfortable with, and constantly adapting helps me to do so.</p>
+            <p>4. Adaptability is a skill that is needed in absolutely every single phase of life.</p>
+
+            <h2>Peace</h2>
+            <p>1. I value my peace, and seeing others express violent or sad feelings is something that really hurts me.</p>
+            <p>2. I value being able to suppress those feelings and encouraging others to do the same.</p>
+            <p>3. Finding peace can greatly improve the mood of myself and others around me.</p>
+            <p>4. Peace is the ultimate goal of this world.</p>
+
+            <button onclick="showPage2()">Go to Second Page</button>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div id="page2" style="display:none;">
+            <img src="industry.image.jpg" alt="Industry of Interest image">
+            <h2>Industry of Interest: Data Science</h2>
+            <p>
+                The data science industry focuses on collecting, analyzing, and interpreting large amounts of data
+                to help organizations make informed decisions. It is widely used in healthcare, finance, technology,
+                and marketing.
+            </p>
+
+            <h2>Career of Interest: Data Scientist</h2>
+            <p>
+                A data scientist uses programming, statistics, and analytical thinking to identify patterns in data.
+                This career interests me because it combines problem-solving, technology, and real-world impact.
+            </p>
+
+            <h2>Ethical Issue in This Career</h2>
+            <p>
+                One ethical issue that could arise is data privacy. Data scientists often work with sensitive
+                personal information, and mishandling this data could violate individual privacy rights.
+            </p>
+
+            <h2>How My Personal Values Shape My Response</h2>
+            <p>
+                My values of empathy and peace guide me to treat personal data with care and respect.
+                I would prioritize ethical decision-making and ensure that individuals are not harmed
+                by how their data is collected or used.
+            </p>
+
+            <h2>Cybersecurity Issues in This Industry</h2>
+            <p>
+                Cybersecurity issues such as data breaches, unauthorized access, and weak system protections
+                can put sensitive information at risk in the data science industry.
+            </p>
+
+            <h2>Cybersecurity Best Practices</h2>
+            <p>
+                Best practices include encrypting data, using strong passwords, limiting access to sensitive
+                information, and regularly updating systems to protect against cyber threats.
+            </p>
+
+            <button onclick="showPage1()">Back to Main Page</button>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Mitchell Hjelmar — Winter 2025/2026</p>
+    </footer>
+
+    <script>
+        function showPage2() {
+            document.getElementById("page1").style.display = "none";
+            document.getElementById("page2").style.display = "block";
+        }
+
+        function showPage1() {
+            document.getElementById("page2").style.display = "none";
+            document.getElementById("page1").style.display = "block";
+        }
+    </script>
+</body>
+</html>
